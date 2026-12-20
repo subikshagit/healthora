@@ -1,0 +1,9 @@
+.venv/
+venv/
+env/
+disease_env/
+instance/
+__pycache__/
+*.pyc
+frontend/node_modules/
+.env

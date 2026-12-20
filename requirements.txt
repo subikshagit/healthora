@@ -1,0 +1,7 @@
+Flask==3.1.2
+Werkzeug>=3.1,<4
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+reportlab==4.4.10
+gunicorn>=23,<25; platform_system != "Windows"
